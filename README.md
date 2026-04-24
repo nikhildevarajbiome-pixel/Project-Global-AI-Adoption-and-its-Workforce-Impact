@@ -1,5 +1,5 @@
 # Project-Global-AI-Adoption-and-its-Workforce-Impact
-Global AI Adoption & Workforce Impact Analysis
+
 📌 Overview
 
 This project analyzes how Artificial Intelligence (AI) adoption is impacting the global workforce. It focuses on understanding how AI is used across industries and how it affects productivity, jobs, and business outcomes.
